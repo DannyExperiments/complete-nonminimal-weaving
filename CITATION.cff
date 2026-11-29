@@ -5,8 +5,11 @@ title: "Two orthonormal bases with complete weavings and a nonminimal weaving"
 authors:
   - name: DannyExperiments
 repository-code: "https://github.com/DannyExperiments/complete-nonminimal-weaving"
+version: "1.0.0"
+doi: "10.5281/zenodo.24653063"
 preferred-citation:
   type: article
   title: "Two orthonormal bases with complete weavings and a nonminimal weaving"
   authors:
     - name: DannyExperiments
+  doi: "10.5281/zenodo.24653063"
