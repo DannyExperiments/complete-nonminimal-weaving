@@ -1,0 +1,1 @@
+81 exact analytic coefficients checked, including the scaled partial-sum recurrence.

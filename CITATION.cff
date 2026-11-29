@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this manuscript using its title and repository."
+type: software
+title: "Two orthonormal bases with complete weavings and a nonminimal weaving"
+authors:
+  - name: DannyExperiments
+repository-code: "https://github.com/DannyExperiments/complete-nonminimal-weaving"
+preferred-citation:
+  type: article
+  title: "Two orthonormal bases with complete weavings and a nonminimal weaving"
+  authors:
+    - name: DannyExperiments
